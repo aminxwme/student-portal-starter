@@ -1,0 +1,190 @@
+/* Сброс базовых стилей */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-surface: #ffffff;
+  --color-border: #d9dee3;
+  --color-text-muted: #64748b;
+  --radius-base: 8px;
+  --spacing-unit: 8px;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2933;
+  background-color: #f5f7fa;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--spacing-unit) * 2) calc(var(--spacing-unit) * 3);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.app-header__logo {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.app-main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: calc(var(--spacing-unit) * 4) calc(var(--spacing-unit) * 3);
+}
+
+.app-footer {
+  text-align: center;
+  padding: calc(var(--spacing-unit) * 3);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.login-form {
+  background-color: var(--color-surface);
+  padding: calc(var(--spacing-unit) * 4);
+  border-radius: var(--radius-base);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto; 
+  
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.login-form label {
+  font-weight: 600;
+  margin-bottom: calc(var(--spacing-unit) * -1); 
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: calc(var(--spacing-unit) * 1.5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  border-color: var(--color-primary);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-unit);
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.login-form button {
+  padding: calc(var(--spacing-unit) * 1.5);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-base);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: var(--spacing-unit);
+}
+
+.login-form button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+
+.profile-card {
+  background-color: var(--color-surface);
+  padding: calc(var(--spacing-unit) * 4);
+  border-radius: var(--radius-base);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  
+  
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 4);
+  align-items: center;
+}
+
+.profile-card__avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-border);
+}
+
+.profile-card__info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-unit);
+}
+
+.profile-card__info h1 {
+  margin-bottom: calc(var(--spacing-unit) * 2);
+  font-size: 1.5rem;
+  color: var(--color-primary-dark);
+}
+
+.profile-field {
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--spacing-unit);
+}
+
+.profile-field__label {
+  font-weight: 600;
+  width: 100px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+@media (min-width: 600px) {
+  .profile-card {
+    flex-direction: row; 
+    align-items: flex-start;
+  }
+  
+  .profile-card__info {
+    padding-left: calc(var(--spacing-unit) * 3);
+  }
+}
+
+
+@media (min-width: 1200px) {
+  .profile-card {
+    max-width: 1000px;
+    padding: calc(var(--spacing-unit) * 6);
+  }
+  
+  .profile-card__avatar img {
+    width: 180px;
+    height: 180px;
+  }
+}
