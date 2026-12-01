@@ -59,3 +59,54 @@ console.log("Лучший предмет:", getBestSubject(grades));
 
 console.log("Оценки за 1 семестр:", getGradesBySemester(grades, 1));
 console.log("Средний балл:", getAverageGrade(grades));
+
+const form = document.querySelector(".login-form");
+const message = document.querySelector("#login-message");
+
+if (form) {
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const loginInput = document.querySelector("#login");
+        const passwordInput = document.querySelector("#pwd");
+        const login = loginInput.value;
+        const password = passwordInput.value;
+
+        
+        message.textContent = validateLogin(login, password);
+
+        const isSuccess = login === "ivanov" && password === "student123";
+        message.classList.toggle("message--success", isSuccess);
+        message.classList.toggle("message--error", !isSuccess);
+                
+        loginInput.classList.toggle("input--error", login === "");
+        passwordInput.classList.toggle("input--error", password === "");
+    });
+}
+
+const tabButtons = document.querySelectorAll(".tab-button");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+if (tabButtons.length > 0) {
+    tabButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            
+            tabButtons.forEach((b) => b.classList.remove("is-active"));
+            
+            tabPanels.forEach((p) => p.classList.add("is-hidden"));
+            
+            
+            btn.classList.add("is-active");
+            document.querySelector(btn.dataset.target).classList.remove("is-hidden");
+        });
+    });
+}
+
+const list = document.querySelector("#grades-list");
+if (list && typeof grades !== 'undefined') {
+    grades.forEach((g) => {
+        const item = document.createElement("li");
+        item.textContent = `${g.subject} — ${g.grade}`;
+        list.appendChild(item);
+    });
+}

@@ -13,44 +13,64 @@
 
     <main class="app-main">
         
-        <section class="profile-card">
-            
-           
-            <div class="profile-card__avatar">
-                <img src="https://via.placeholder.com/150" alt="Аватар студента">
-            </div>
+        
+        <nav class="tabs">
+            <button class="tab-button is-active" data-target="#tab-profile">Профиль</button>
+            <button class="tab-button" data-target="#tab-grades">Оценки</button>
+            <button class="tab-button" data-target="#tab-about">О себе</button>
+        </nav>
 
-            
-            <div class="profile-card__info">
-                <h1>Профиль</h1>
+        
+        <section id="tab-profile" class="tab-panel">
+            <section class="profile-card">
                 
-                <div class="profile-field">
-                    <span class="profile-field__label">ФИО</span>
-                    <span class="profile-field__value">Танакулова Амина Хапкеновна</span>
+                <div class="profile-card__avatar">
+                    <img src="https://via.placeholder.com/150" alt="Аватар студента">
+                </div>
+
+                <div class="profile-card__info">
+                    <h1>Профиль</h1>
+                    
+                    <div class="profile-field">
+                        <span class="profile-field__label">ФИО</span>
+                        <span class="profile-field__value">Танакулова Амина Хапкеновна</span>
+                    </div>
+                    
+                    <div class="profile-field">
+                        <span class="profile-field__label">Группа</span>
+                        <span class="profile-field__value">ИСТ-252т</span>
+                    </div>
+                    
+                    <div class="profile-field">
+                        <span class="profile-field__label">Курс</span>
+                        <span class="profile-field__value">2</span>
+                    </div>
+                    
+                    <div class="profile-field">
+                        <span class="profile-field__label">Email</span>
+                        <span class="profile-field__value">tanakulova07@bk.ru</span>
+                    </div>
+                    
+                    <div class="profile-field">
+                        <span class="profile-field__label">Телефон</span>
+                        <span class="profile-field__value">+7 908-107-69-42</span>
+                    </div>
                 </div>
                 
-                <div class="profile-field">
-                    <span class="profile-field__label">Группа</span>
-                    <span class="profile-field__value">ИСТ-252т</span>
-                </div>
-                
-                <div class="profile-field">
-                    <span class="profile-field__label">Курс</span>
-                    <span class="profile-field__value">2</span>
-                </div>
-                
-                <div class="profile-field">
-                    <span class="profile-field__label">Email</span>
-                    <span class="profile-field__value">tanakulova07@bk.ru</span>
-                </div>
-                
-                <div class="profile-field">
-                    <span class="profile-field__label">Телефон</span>
-                    <span class="profile-field__value">+7 908-107-69-42</span>
-                </div>
-            </div>
-            
+            </section>
         </section>
+
+        
+        <section id="tab-grades" class="tab-panel is-hidden">
+            <ul id="grades-list"></ul>
+        </section>
+
+        
+        <section id="tab-about" class="tab-panel is-hidden">
+            <h2>О себе</h2>
+            <p>Я студентка 2 курса. Люблю веб-разработку и дизайн.</p>
+        </section>
+
     </main>
 
     <footer class="app-footer">
