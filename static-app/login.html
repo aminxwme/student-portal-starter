@@ -7,35 +7,34 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-      <header class="app-header">
-        <div class="app-header__logo">Личный кабинет студента</div>
-    </header>
+  <header class="app-header">
+    <div class="app-header__logo">Личный кабинет студента</div>
+  </header>
 
-    <main class="app-main">
-        <form class="login-form">
-            <h1>Вход</h1>
-            
-            <label for="login">Логин</label>
-            <input id="login" type="text" required placeholder="Введите логин">
-            
-            <label for="pwd">Пароль</label>
-            <input id="pwd" type="password" required placeholder="Введите пароль">
-            
-            <label class="checkbox-label">
-                <input type="checkbox" id="remember">
-                Запомнить меня
-            </label>
-            
-            <button type="submit">Войти</button>
-        </form>
-        
-        <p id="login-message"></p>
-    </main>
+  <main class="app-main">
+    <form class="login-form" novalidate>
+      <h1>Вход</h1>
 
-    <footer class="app-footer">
-        <p>&copy; 2026 «Личный кабинет студента»</p>
-    </footer>
+      <label for="login">Логин</label>
+      <input id="login" type="text" placeholder="Введите логин">
 
+      <label for="pwd">Пароль</label>
+      <input id="pwd" type="password" placeholder="Введите пароль">
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="remember">
+        Запомнить меня
+      </label>
+
+      <button type="submit">Войти</button>
+    </form>
+
+    <p id="login-message"></p>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2026 «Личный кабинет студента»</p>
+  </footer>
 
   <script src="js/app.js" defer></script>
 </body>

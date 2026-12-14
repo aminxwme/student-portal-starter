@@ -1,4 +1,3 @@
-/* Сброс базовых стилей */
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -63,8 +62,8 @@ a {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   width: 100%;
   max-width: 400px;
-  margin: 0 auto; 
-  
+  margin: 0 auto;
+
   display: flex;
   flex-direction: column;
   gap: calc(var(--spacing-unit) * 2);
@@ -72,7 +71,7 @@ a {
 
 .login-form label {
   font-weight: 600;
-  margin-bottom: calc(var(--spacing-unit) * -1); 
+  margin-bottom: calc(var(--spacing-unit) * -1);
 }
 
 .login-form input[type="text"],
@@ -114,7 +113,6 @@ a {
   background-color: var(--color-primary-dark);
 }
 
-
 .profile-card {
   background-color: var(--color-surface);
   padding: calc(var(--spacing-unit) * 4);
@@ -123,8 +121,7 @@ a {
   width: 100%;
   max-width: 800px;
   margin: 0 auto;
-  
-  
+
   display: flex;
   flex-direction: column;
   gap: calc(var(--spacing-unit) * 4);
@@ -167,57 +164,70 @@ a {
 
 @media (min-width: 600px) {
   .profile-card {
-    flex-direction: row; 
+    flex-direction: row;
     align-items: flex-start;
   }
-  
+
   .profile-card__info {
     padding-left: calc(var(--spacing-unit) * 3);
   }
 }
-
 
 @media (min-width: 1200px) {
   .profile-card {
     max-width: 1000px;
     padding: calc(var(--spacing-unit) * 6);
   }
-  
+
   .profile-card__avatar img {
     width: 180px;
     height: 180px;
   }
 }
 
-.message--success { color: #00A896; font-weight: bold; }
-.message--error { color: #D64545; font-weight: bold; }
-
-
-.is-hidden { display: none; }
-
-.tabs {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-    justify-content: center;
+#login-message {
+  max-width: 400px;
+  margin: 16px auto 0;
+  text-align: center;
 }
 
-.tab-button {
-    padding: 10px 20px;
-    border: none;
-    background: #e2e8f0;
-    cursor: pointer;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: background 0.3s;
+.message--success {
+  color: #00A896;
+  font-weight: bold;
 }
 
-.tab-button.is-active {
-    background: #2563eb; 
-    color: white;
+.message--error {
+  color: #D64545;
+  font-weight: bold;
 }
 
 .input--error {
-    border: 2px solid #D64545 !important;
-    outline: none;
+  border: 2px solid #D64545 !important;
+  outline: none;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.tab-button.is-active {
+  background: #2563eb;
+  color: white;
 }
